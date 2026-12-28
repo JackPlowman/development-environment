@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Define the path to your projects folder
-PROJECTS_DIR="$HOME/Projects/Personal"
+PROJECTS_DIR="$HOME/Projects"
 
 # Check if the directory exists
 if [ ! -d "$PROJECTS_DIR" ]; then
