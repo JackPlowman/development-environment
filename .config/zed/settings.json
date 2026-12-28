@@ -10,7 +10,7 @@
   "code_lens": "on",
   "languages": {
     "Python": {
-      "language_servers": ["!basedpyright", "ty"],
+      "language_servers": ["!basedpyright", "ty", "ruff"],
       "inlay_hints": {
         "enabled": true
       }
