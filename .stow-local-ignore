@@ -3,6 +3,7 @@
 .git
 .gitattributes
 .github
+.gitignore
 Brewfile
 LICENCE
 README.md
