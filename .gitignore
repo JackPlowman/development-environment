@@ -1,0 +1,5 @@
+# Stow can link ~/.config or ~/.config/zed to this public repository, so anything apps save there lands here.
+.config/*
+!.config/zed/
+.config/zed/*
+!.config/zed/settings.json
