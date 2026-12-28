@@ -17,7 +17,7 @@
     }
   },
   "edit_predictions": {
-    "provider": "copilot"
+    "provider": "none"
   },
   "terminal": {
     "env": {
